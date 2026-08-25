@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文 Lira 图像提示词"
+  short_description: "为 Higgsfield 等图像模型编写和修复全中文提示词"
+  default_prompt: "使用 $lira 把我的需求优化成全中文图像生成或编辑提示词。"
